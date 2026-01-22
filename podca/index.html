@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AppLanding</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">Samuel<span>Cavalcante</span></div>
+
+    <!-- BOTÃO HAMBURGUER (MOBILE) -->
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Abrir menu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav class="nav-menu" id="navMenu">
+        <a href="#hero-mockup">Perfil Profissional</a>
+        <a href="#caminho">Meu Caminho</a>
+        <a href="#formacao">Formação</a>
+        <a href="#conhecimento">Tech</a>
+        <a href="#youtube">YouTube</a>
+        <a href="#ingles">Inglês</a>
+        <a href="#contribuição">Contribuição</a>
+    
+    </nav>
+</header>
+
+
+
+
+<section  id = "hero" class="hero">
+    <div class="hero-text">
+        <h1>Samuel Cavalcante Android Developer</h1>
+        <p>
+         Sei o valor do trabalho e o significado de cada oportunidade.
+        </p>
+    
+        <div class="social-icons">
+            <a href="https://www.linkedin.com/in/seu-linkedin" target="_blank" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+
+            <a href="https://www.youtube.com/@seucanal" target="_blank" aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+                <button class="btn">Currículo</button>
+ 
+            </div>
+        </div>
+    </div>
+
+     
+    </div>
+
+    <div  class="hero-mockup">
+        <img src="shop.jpg"Tela de Login do App">
+    </div>
+</section>
+
+<div class="section-divider"></div>
+
+<section  id = "hero-mockup" class="app-preview">
+
+
+    <h2>Perfil Profisional</h2>
+    <p>Já vendi balas no semáforo e passei por muitas outras experiências que me tornaram uma pessoa resiliente diante dos desafios.</p>
+
+    <div class="preview-grid">
+
+        <div class="app-card">
+            <img src="photo_5114035371036576723_y.jpg" alt="Tela de Login">
+            <h3>Proatividade</h3>
+            <p> Ser proativo, para mim, não é passar por cima da liderança, mas sim oferecer o meu melhor conforme minhas condições. </p>
+        </div>
+
+        <div class="app-card">
+            <img src="terno.jpg" alt="Dashboard">
+            <h3>Contribuição</h3>
+            <p>Gosto de me sentir útil no local de trabalho e quando estou contribuindo para algo, sinto que tenho valor.</p>
+        </div>
+
+        <div class="app-card">
+            <img src="posto.jpg" alt="Fluxo de Pedido">
+            <h3>Atitude</h3>
+            <p>Não me deixo limitar por dificuldades e acredito que boas ideias crescem quando acompanhadas de atitudes e adaptação ao tempo.</p>
+        </div>
+
+        <div class="app-card">
+            <img src="shop.jpg" alt="Perfil do Usuário">
+            <h3>Erros</h3>
+            <p>Sou um Profisional que reconhece seus erros, aprende com eles e busca evolução constante.</p>
+        </div>
+
+    </div>
+</section>
+<div class="section-divider"></div>
+
+<section class="solution">
+    <div class="solution-image">
+        <img src="posto.jpg" alt="Dashboard do App">
+    </div>
+
+    <div id = "caminho" class="solution-text">
+        <h2>Meu caminho...</h2>
+        <p>
+         Sou apaixonado pelo desenvolvimento de aplicativos nativos Android, mas isso não significa que meu interesse se limita a essa área. Pelo contrário, recentemente iniciei o curso técnico presencial de Sistemas para Internet, cuja grade curricular é focada em desenvolvimento front-end e back-end. A escolha por um curso técnico não foi apenas por questões econômicas, mas também estratégica: o tempo de duração mais curto e o conteúdo direto ao ponto me permitem ganhar mais tempo para me dedicar à prática, que acredito ser responsável por 80% do verdadeiro aprendizado. Além disso, vejo este curso como uma porta de entrada sólida para futuramente cursar Engenharia de Software. Atualmente estou no primeiro semestre, porém já tenho contato prático com programação. Minhas tecnologias de estudo incluem Kotlin, Java, Spring Boot com Kotlin, o framework Jetpack Compose e Firebase. Minha rotina de estudos se baseia nesses pilares, mas isso não significa que vou me limitar a eles. Meu objetivo é me tornar um desenvolvedor full stack web e Android de sucesso.
+        
+    </div>
+</section>
+<div class="section-divider"></div>
+
+
+
+
+
+
+<section id = "formacao" class="features">
+    <h2>Técnico em Informática para Internet</h2>
+    <p class="subtitle">Cursando: Primeiro Semestre</p>
+    <p class="subtitle">Atualmente estou no primeiro semestre, porém já tenho contato prático com programação.</p>
+    <h2>Competência acadêmica</h2>
+
+    <div class="carousel-wrapper">
+        <button class="carousel-btn left" onclick="scrollCarousel(-1)">‹</button>
+
+        <div class="features-carousel" id="carousel">
+            <div class="feature-card"><h3>Elaborar aplicações para web</h3></div>
+            <div class="feature-card"><h3>Desenvolver aplicações para websites</h3></div>
+            <div class="feature-card"><h3>Codificar front-end de aplicações web</h3></div>
+            <div class="feature-card"><h3>Publicar aplicações web</h3></div>
+            <div class="feature-card"><h3>Projeto Integrador: Front-end</h3></div>
+            <div class="feature-card"><h3>Desenvolver algoritmos</h3></div>
+            <div class="feature-card"><h3>Codificar back-end de aplicações web</h3></div>
+            <div class="feature-card"><h3>Desenvolver serviços web</h3></div>
+            <div class="feature-card"><h3>Organizar o processo de desenvolvimento</h3></div>
+            <div class="feature-card"><h3>Projeto Integrador: Back-end</h3></div>
+            <div class="feature-card"><h3>Implementar banco de dados para web</h3></div>
+            <div class="feature-card"><h3>Desenvolver interface para dispositivos móveis</h3></div>
+            <div class="feature-card"><h3>Codificar aplicações para dispositivos móveis</h3></div>
+        </div>
+
+        <button class="carousel-btn right" onclick="scrollCarousel(1)">›</button>
+    </div>
+</section>
+<div class="section-divider"></div>
+
+
+
+
+
+<section id = "conhecimento" class="app-preview">
+    <h2>Conhecimento</h2>
+    <p>Pretendo amadurecer meu Conhecimento técnicas e me tornar um desenvolvedor completo.</p>
+
+    <div class="preview-grid">
+
+        <div class="app-card">
+            <img src="kot.png" alt="Tela de Login">
+                 <h3>Linguagem Kotlin</h3>
+                 <p>Sou apaixonado pela linguagem Koltin</p>
+            
+        </div>
+
+        <div class="app-card">
+            <img src="spring.jpg">
+              <h3>Spring Boot</h3>
+              <p>Atualmente, estou estudando com muita paciência e dedicação. </p>
+           
+        </div>
+
+        <div class="app-card">
+             <img src="jetpack_compose.png">
+             <h3>Jetpack Composer</h3>
+              <p> </p>
+           
+        
+        </div>
+
+        <div class="app-card">
+             <img src="java.webp">
+        
+          
+        </div>
+
+
+
+
+    </div>
+
+
+</section>
+
+<div id = "youtube" class="section-divider"></div>
+
+<section class="solution">
+    <div class="solution-image">
+        <img src="youtube.png" alt="Dashboard do App">
+    </div>
+
+    <div class="solution-text">
+        <h2>Estou no YouTube</h2>
+        <p>
+         Reconheço que produzir conteúdo para o YouTube não me torna o melhor em nada mas demonstra algo que valorizo muito: atitude. A atitude de não ter medo de me expor, de me comunicar e principalmente, de expressar o meu entendimento sobre algo que ainda estou aprendendo.Isso, diz muito sobre quem eu sou e sobre o quanto posso contribuir em uma equipe. Além disso, o simples ato de ligar uma câmera e me comunicar me força a melhorar minha habilidade de expressão.
+            
+        
+    </div>
+        
+</section>
+
+<div class="section-divider"></div>
+
+
+<div id = "ingles"   class="video-info-card">
+    <video controls   loop playsinline>
+        <source src="video/ingles.mp4" type="">
+        Cursando Inglês por conta própria
+    </video>
+
+    <div class="video-info-content">
+        <h3>Cursando Inglês por conta própria</h3>
+        <p>
+            Atualmente estudo inglês por conta própria, motivado principalmente por questões financeiras. Ainda assim, tenho plena consciência da importância do idioma para o meu crescimento pessoal e profissional. Por isso, tenho como objetivo investir em cursos no futuro, buscando aprimorar cada vez mais minha comunicação em inglês e alcançar um nível de fluência mais sólido.
+        </p>
+    </div>
+</div>
+
+<section class="solution">
+    <div class="solution-image">
+        <img src="logo2 (2).jpeg" alt="Pessoa usando app">
+    </div>
+
+    <div class="solution-text">
+        <h2>Conhecimento Complementar</h2>
+        <p>Tenho muito o que evoluir:</p>
+        <ul>
+            <p>✔ Cursando Inglês por conta própria</p>
+            <p>✔ Excel nível básico</p>
+            <p>✔ Comunicação assertiva  </p>
+            <p>✔ Gestão de pessoas  </p>
+            <p>✔ Vendas  </p>
+        </ul>
+        <button class="btn">Currículo</button>
+         <button class="btn">Carta de apresentação</button>
+    </div>
+</section>
+
+
+<section id = "#contribuição"class="image-cards">
+    <h2>Contribuição</h2>
+    <p>Samuel Cavalcante</p>
+
+    <div class="image-cards-wrapper">
+        <div class="image-card">
+            <img src="imagem/salao (1).jpg" alt="Imagem profissional">
+            <div class="image-card-text">
+               
+            </div>
+        </div>
+
+        <div class="image-card">
+            <img src="imagem/salao (3).jpg" alt="Ambiente de trabalho">
+            <div class="image-card-text">
+                
+            </div>
+        </div>
+
+        <div class="image-card">
+            <img src="imagem/photo_5064514913506013306_y.jpg" alt="Atitude">
+            <div class="image-card-text">
+                
+            </div>
+        </div>
+
+        
+<div  id="contribuição" class="video-info-card">
+    
+    <video controls   loop playsinline>
+        <source src="video/projeto ‐ Feito com o Clipchamp.mp4" type="">
+        Cursando Inglês por conta própria
+    </video>
+
+    <div  class="video-info-content">
+        <h3>Contribuição e iniciativa</h3>
+        <p> Procurei oferecer o meu melhor conforme as minhas condições e principalmente em poder contribuir para melhoria administrativa. </p>
+    </div>
+</div>
+
+
+
+         
+
+
+
+
+
+    </div>
+</section>
+
+
+<div class="section-divider"></div>
+
+
+
+<section class="image-carousel">
+    <h2>Galeria</h2>
+    <p>Jetpack Composer</p>
+
+    <div class="carousel-container">
+        <button class="carousel-btn left" onclick="scrollImages(-1)">‹</button>
+
+        <div class="carousel-track" id="imageCarousel">
+           
+
+            <div class="image-card">
+                <img src="imagem/YesApp – SignupScreen.kt [YesApp.app.main] 27_07_2025 16_25_55.png" alt="Profissionalismo">
+                <h3>Demonstração</h3>
+            
+               
+            </div>
+
+            
+
+            <div class="image-card">
+                <img src="imagem/YesApp – WelcomeScreen.kt [YesApp.app.main] 17_07_2025 01_15_03.png" alt="Profissionalismo">
+                  <h3>Demonstração</h3>
+            </div>
+
+
+            <div class="image-card">
+                <img src="imagem/YesApp – WelcomeScreen.kt [YesApp.app.main] 17_07_2025 01_16_22.png" alt="Profissionalismo">
+                 <h3>Demonstração</h3>
+            </div>
+
+
+             <div class="image-card">
+                <img src="imagem/Smagalhoes – MainActivity.kt [Smagalhoes.app.main] 26_12_2025 23_58_53.png"Postura profissional">
+                 <h3>Demonstração</h3>
+            </div>
+
+            <div class="image-card">
+                <img src="imagem/Smagalhoes – MainActivity.kt [Smagalhoes.app.main] 27_12_2025 00_05_23.png" alt="Ambiente">
+                  <h3>Demonstração</h3>
+            </div>
+
+            <div class="image-card">
+                <img src="imagem/Smagalhoes – MainActivity.kt [Smagalhoes.app.main] 29_12_2025 16_28_24.png" alt="Atitude">
+                 <h3>Demonstração</h3>
+            </div>
+
+
+
+
+            
+             <div class="image-card">
+                <img src="imagem/TelaLogin.png"Postura profissional">
+                 <h3>Demonstração</h3>
+            </div>
+
+            <div class="image-card">
+                <img src="imagem/TelaLoginyes.png" alt="Ambiente">
+                  <h3>Demonstração</h3>
+            </div>
+
+            <div class="image-card">
+                <img src="imagem/TelaLogoyes.png" alt="Atitude">
+                 <h3>Demonstração</h3>
+            </div>
+
+             <div class="image-card">
+                <img src="imagem/localiza.png" alt="Atitude">
+               <h3>Demonstração</h3>
+            </div>
+
+              <div class="image-card">
+                <img src="imagem/SAMAPP.png" alt="Atitude">
+                  <h3>Demonstração</h3>
+            </div>
+
+
+              <div class="image-card">
+                <img src="imagem/VAI.png" alt="Atitude">
+                  <h3>Demonstração</h3>
+            </div>
+
+               <div class="image-card">
+                <img src="imagem/salao (4).jpg" alt="Atitude">
+                 <h3>Demonstração</h3>
+            </div>
+
+
+               <div class="image-card">
+                <img src="imagem/salao (5).jpg" alt="Atitude">
+                  <h3>Demonstração</h3>
+            </div>
+
+               <div class="image-card">
+                <img src="imagem/salao (6).jpg" alt="Atitude">
+                <h3>Demonstração</h3>
+            </div>
+
+        </div>
+
+        <button class="carousel-btn right" onclick="scrollImages(1)">›</button>
+    </div>
+</section>
+
+
+
+<div class="section-divider"></div>
+
+
+<section class="video-section">
+    <h2>Vídeo Demonstração</h2>
+    <p>Samuel Cavalcante </p>
+
+    <div class="video-wrapper">
+              <!-- Botão esquerdo (web) -->
+        <button class="video-btn left" onclick="scrollVideo(-1)">‹</button>
+
+        <div class="video-carousel" id="videoCarousel">
+            <div class="video-card">
+                <video autoplay muted loop playsinline>
+                    <source src="video/document_5154394710105655380.mp4" type="video/mp4">
+                </video>
+               <h3>Demonstração</h3>
+            </div>
+
+              <div class="video-card">
+                <video autoplay muted loop playsinline>
+                    <source src="video/Video Remen ‐ Feito com o Clipchamp.mp4" type="video/mp4">
+                </video>
+                <h3>Demonstração</h3>
+            </div>
+
+            <div class="video-card">
+                <video autoplay muted loop playsinline>
+                    <source src="video/LoteriaApp 2025-10-19 01-35-02.mp4" type="video/mp4">
+                </video>
+                <h3>Demonstração</h3>
+            </div>
+
+            
+            <div class="video-card">
+                <video autoplay muted loop playsinline>
+                    <source src="video/corteefeitos ‐ Feito com o Clipchamp.mp4" type="video/mp4">
+                </video>
+               <h3>Demonstração</h3>
+            </div>
+
+            <div class="video-card">
+                <video autoplay muted loop playsinline>
+                    <source src="video/LoteriaApp – ContadorCViewModel.kt [LoteriaApp.app.main] 2025-09-30 20-47-21.mp4" type="video/mp4">
+                </video>
+               <h3>Demonstração</h3>
+            </div>
+             <div class="video-card">
+                <video autoplay muted loop playsinline>
+                    <source src="video/essepostar.mp4" type="video/mp4">
+                </video>
+               <h3>Demonstração</h3>
+            </div>
+
+        </div>
+         <!-- Botão direito (web) -->
+        <button class="video-btn right" onclick="scrollVideo(1)">›</button>
+    
+
+    </div>
+</section>
+
+
+<div class="section-divider"></div>
+
+
+
+
+
+<script src="codigo.js"></script>
+</body>
+</html>
